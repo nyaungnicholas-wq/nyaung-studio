@@ -13,7 +13,7 @@ This is the source of [nicholasnyaung.com](https://nicholasnyaung.com). Click **
 
 ## Features
 
-- Three.js (WebGL) hero scene on the homepage, with GSAP animation
+- Three.js (WebGL) hero scene on the homepage; GSAP scroll animation on the inner pages
 - All project content in one file, `data.js`; the Work page and one case-study page per project are generated from it
 - Services, about, contact, now, uses, writing and 404 pages
 - Contact form backed by a Vercel function that sends mail through Resend
@@ -92,7 +92,7 @@ Each project in `data.js` looks like this (see the file for full examples):
 
 ## How it works
 
-The pages are hand-written static HTML. Three.js and GSAP load from a CDN, so nothing is bundled. Project content lives in `data.js`; `gen-work.mjs` writes `work.html`, `gen-cases.mjs` writes one `work-<slug>.html` per project, and `gen-sitemap.mjs` rewrites `sitemap.xml`. Commit the generated files, since the host serves them as-is. `seo-check.mjs` scans every page and fails on SEO problems; CI runs the generators and this check on every push. On Vercel, the files in `api/` become serverless functions and `vercel.json` sets headers and redirects.
+The pages are hand-written static HTML. Three.js and GSAP load from CDNs, so nothing is bundled. Project content lives in `data.js`; `gen-work.mjs` writes `work.html`, `gen-cases.mjs` writes one `work-<slug>.html` per project, and `gen-sitemap.mjs` rewrites `sitemap.xml`. Commit the generated files, since the host serves them as-is. `seo-check.mjs` scans every page and fails on SEO problems; CI runs the generators and this check on every push. On Vercel, the files in `api/` become serverless functions and `vercel.json` sets headers and redirects.
 
 ## Project structure
 
