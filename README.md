@@ -1,12 +1,28 @@
-# Portfolio site template
+# Nyaung Studio: Three.js portfolio website template
 
-The source of [nicholasnyaung.com](https://nicholasnyaung.com): a fast, static portfolio site for a freelance developer or small studio. It has a Three.js hero, generated case-study pages, a working contact form and local SEO built in. No framework and no build step.
+A static portfolio site template for freelance developers and small studios, with a Three.js hero, generated case-study pages, a contact form and local SEO. No framework and no build step.
 
-Click **Use this template** at the top of this page to start your own copy.
+[![License: MIT](https://img.shields.io/github/license/nyaungnicholas-wq/nyaung-studio)](LICENSE)
+[![Top language](https://img.shields.io/github/languages/top/nyaungnicholas-wq/nyaung-studio)](https://github.com/nyaungnicholas-wq/nyaung-studio)
+[![CI](https://github.com/nyaungnicholas-wq/nyaung-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/nyaungnicholas-wq/nyaung-studio/actions/workflows/ci.yml)
+[![Live site](https://img.shields.io/website?url=https%3A%2F%2Fnicholasnyaung.com&label=live%20site)](https://nicholasnyaung.com)
+
+![Homepage hero of nicholasnyaung.com](v2/proof/hero-v2.jpg)
+
+This is the source of [nicholasnyaung.com](https://nicholasnyaung.com). Click **Use this template** at the top of this page to start your own copy.
+
+## Features
+
+- Three.js (WebGL) hero scene on the homepage, with GSAP animation
+- All project content in one file, `data.js`; the Work page and one case-study page per project are generated from it
+- Services, about, contact, now, uses, writing and 404 pages
+- Contact form backed by a Vercel function that sends mail through Resend
+- Local SEO built in: structured data, canonical tags, Open Graph tags, sitemap and robots.txt, plus a pre-deploy check script
+- Plain HTML, CSS and JavaScript: no framework, no bundler, no dependencies to install
 
 ## Quick start
 
-You need Python 3 (for the local server) and Node 18+ (for the generators).
+**Prerequisites:** Git, Python 3 (local server) and Node 18+ (generators and SEO check). There is nothing to `npm install`.
 
 1. **Make your copy.** Click **Use this template**, or clone it:
 
@@ -43,7 +59,7 @@ You need Python 3 (for the local server) and Node 18+ (for the generators).
    npx vercel --prod
    ```
 
-## Make it yours
+## Use it as your own template
 
 - [ ] Name, email and links in `index.html`, `components.js` (shared nav and footer) and `contact.html`
 - [ ] The structured data at the top of `index.html`: business name, city, `areaServed` and services. Keep the address at city level if you work from home.
@@ -74,6 +90,10 @@ Each project in `data.js` looks like this (see the file for full examples):
 }
 ```
 
+## How it works
+
+The pages are hand-written static HTML. Three.js and GSAP load from a CDN, so nothing is bundled. Project content lives in `data.js`; `gen-work.mjs` writes `work.html`, `gen-cases.mjs` writes one `work-<slug>.html` per project, and `gen-sitemap.mjs` rewrites `sitemap.xml`. Commit the generated files, since the host serves them as-is. `seo-check.mjs` scans every page and fails on SEO problems; CI runs the generators and this check on every push. On Vercel, the files in `api/` become serverless functions and `vercel.json` sets headers and redirects.
+
 ## Project structure
 
 ```
@@ -103,6 +123,10 @@ server.py             local no-cache dev server
 | `CONTACT_FROM` | The sender address, on a domain you have verified in Resend |
 
 `api/status.js` checks that the live links in `data.js` respond, and `api/ask.js` is a keyword search over `data.js` for the site assistant. Neither needs any keys.
+
+## Contributing
+
+Issues and pull requests are welcome. Before opening a PR, run `node seo-check.mjs` and make sure it prints `SEO CHECK OK`.
 
 ## License
 
