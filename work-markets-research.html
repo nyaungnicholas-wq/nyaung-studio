@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-page="work">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignalDeck &amp; Markets Research | Nicholas Nyaung</title>
+  <link rel="canonical" href="https://nicholasnyaung.com/work-markets-research.html" />
+  <meta name="description" content="A falsifiable market-intelligence engine and nine research studies with negative results reported openly." />
+  <meta name="theme-color" content="#f5efe6" />
+  <script>document.documentElement.classList.add('js');</script>
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://nicholasnyaung.com/work-markets-research.html" />
+  <meta property="og:title" content="SignalDeck &amp; Markets Research — A falsifiable market-intelligence engine and nine research studies with negative results reported openly" />
+  <meta property="og:description" content="A falsifiable market-intelligence engine and nine research studies with negative results reported openly." />
+  <meta property="og:image" content="https://nicholasnyaung.com/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://nicholasnyaung.com/assets/og.png" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Caveat+Brush&family=Manrope:wght@400;500;600;700&display=swap" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="paper.css?v=5" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"SignalDeck & Markets Research","headline":"SignalDeck & Markets Research — A falsifiable market-intelligence engine and nine research studies with negative results reported openly","description":"SignalDeck is a market-intelligence engine written in Go with an audited, falsifiable claim registry. Every forecast is pre-registered with fixed rules before results arrive, logged to a tamper-evident signed ledger, and graded later against a null baseline. The codebase spans hundreds of thousands of lines across hundreds of commits. By its own measurement the directional stock signal did not beat the baseline, and that negative finding is reported rather than hidden. Alongside SignalDeck sit nine market studies and systems: sector-rotation paper trading, a plain-English strategy backtester, a machine-learning stock-direction study, a long-only broker execution layer that runs dry-run by default, Nasdaq futures research that is backtest-only, and a falsifiable trend-following study with a negative result. TickStream, a Go consolidated crypto order book, merges Coinbase and Kraken level-2 feeds into one best bid/offer with a wait-free read path and a measured median end-to-end apply latency of 7.4 microseconds. Research only, not investment advice.","creator":{"@id":"https://nicholasnyaung.com/#nicholas"},"isPartOf":{"@id":"https://nicholasnyaung.com/#site"},"keywords":"Go, Python, SQLite, TypeScript","about":"Research"}</script>
+</head>
+<body>
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <main id="top">
+    <section class="page-hero">
+      <div class="wrap case-wrap">
+        <a href="work.html" class="case-back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg> All work</a>
+        <span class="eyebrow reveal">Research</span>
+        <h1 class="reveal" data-d="1">SignalDeck &amp; Markets Research</h1>
+        <p class="lede reveal" data-d="2">A falsifiable market-intelligence engine and nine research studies with negative results reported openly</p>
+        <div class="case-meta reveal" data-d="3">
+          <span class="status built"><span class="sd"></span>Built</span>
+          
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:8px">
+      <div class="wrap case-wrap">
+        <div class="case-cover cover cat-quant reveal"><span class="proj-emblem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 6"/><polyline points="15 6 21 6 21 12"/></svg></span></div>
+        <div class="prose reveal" style="margin:30px 0 22px"><p>SignalDeck is a market-intelligence engine written in Go with an audited, falsifiable claim registry. Every forecast is pre-registered with fixed rules before results arrive, logged to a tamper-evident signed ledger, and graded later against a null baseline. The codebase spans hundreds of thousands of lines across hundreds of commits. By its own measurement the directional stock signal did not beat the baseline, and that negative finding is reported rather than hidden. Alongside SignalDeck sit nine market studies and systems: sector-rotation paper trading, a plain-English strategy backtester, a machine-learning stock-direction study, a long-only broker execution layer that runs dry-run by default, Nasdaq futures research that is backtest-only, and a falsifiable trend-following study with a negative result. TickStream, a Go consolidated crypto order book, merges Coinbase and Kraken level-2 feeds into one best bid/offer with a wait-free read path and a measured median end-to-end apply latency of 7.4 microseconds. Research only, not investment advice.</p></div>
+        <div class="metric-strip reveal" style="margin:4px 0 26px"><div class="metric"><span class="mv">9</span><span class="ml">studies and systems</span></div><div class="metric"><span class="mv">7.4 µs</span><span class="ml">median order-book apply latency (TickStream)</span></div><div class="metric"><span class="mv">0</span><span class="ml">negative results hidden</span></div><div class="metric"><span class="mv">100k+</span><span class="ml">lines of code (SignalDeck)</span></div></div>
+        
+      <div class="feature-grid reveal" style="grid-template-columns:1fr 1fr;margin-bottom:8px">
+        <div class="feature"><h3>The problem</h3><p>Most market research hides negative results and lacks falsifiable claims. Forecasts are often made after the fact or graded against shifting baselines. There is no standard for pre-registering predictions with fixed rules and auditing outcomes against a null baseline. Existing codebases rarely combine a claim registry, tamper-evident logging, and honest reporting of negative findings. Crypto order books often have high latency or lack wait-free read paths for merged feeds.</p></div>
+        <div class="feature"><h3>What I built</h3><p>SignalDeck demonstrates a falsifiable research pipeline where negative results are published openly. The directional stock signal did not beat the null baseline and this is reported as a finding. Nine studies and systems accompany the engine covering equities and crypto. TickStream achieves 7.4 microseconds median end-to-end apply latency for merged Coinbase and Kraken level-2 feeds with a wait-free read path. TickStream source is public at github.com/nyaungnicholas-wq/tickstream. This work is research only, not investment advice.</p></div>
+      </div>
+        <h2 class="reveal" style="font-size:clamp(24px,3vw,32px);letter-spacing:-0.02em;margin:14px 0 14px">How it works</h2>
+        <div class="prose reveal" style="margin:0 0 30px"><p>Built SignalDeck in Go with a claim registry that pre-registers every forecast with fixed rules before results arrive. Forecasts are logged to a tamper-evident signed ledger and graded against a null baseline. The system reports its own negative finding that the directional stock signal did not beat the baseline. Nine companion studies explore sector rotation, strategy backtesting, machine learning direction, broker execution, Nasdaq futures, and trend following with a negative result. TickStream merges Coinbase and Kraken level-2 feeds into a single best bid/offer using a wait-free read path, achieving 7.4 microseconds median apply latency. All work is research only, not investment advice.</p></div>
+        <div class="m-result reveal" style="margin:6px 0 30px"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>A falsifiable market-intelligence engine and nine research studies that report negative findings openly, plus a wait-free crypto order book with 7.4 microsecond median latency.</span></div>
+        <h2 class="reveal" style="font-size:clamp(24px,3vw,32px);letter-spacing:-0.02em;margin:8px 0 16px">Highlights</h2>
+        <ul class="case-list reveal"><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Falsifiable claim registry with pre-registered forecasts</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Tamper-evident signed ledger for auditability</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Negative directional signal result reported openly</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Nine studies and systems across equities and crypto</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>TickStream 7.4 µs median apply latency wait-free</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>TickStream source public on GitHub</span></li></ul>
+        
+        <div class="case-meta reveal" style="margin-top:30px"><span class="proj-tag">Go</span><span class="proj-tag">Python</span><span class="proj-tag">SQLite</span><span class="proj-tag">TypeScript</span></div>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="wrap case-wrap">
+        <div class="case-nav">
+          <a href="work-creatorledger.html"><div class="dir">← Previous</div><div class="nm">CreatorLedger</div></a>
+          <a class="next" href="work-shanty-realestate.html"><div class="dir">Next →</div><div class="nm">Shanty Soerjono — Realtor Site</div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap">
+        <div class="cta-card reveal">
+          <span class="eyebrow" style="justify-content:center">Want one of these?</span>
+          <h2>Let's build <span class="brand-text">yours.</span></h2>
+          <p>Tell me what you're trying to ship — you'll get a scoped plan and a straight answer.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary btn-lg">Start a project</a>
+            <a href="work.html" class="btn btn-ghost btn-lg">See all work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="data.js?v=7"></script>
+  <script src="components.js?v=5"></script>
+  <script src="app.js?v=6"></script>
+  <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
+  <script defer src="motion.js?v=6"></script>
+  <script defer src="premium.js?v=4"></script>
+  <script defer src="assistant.js?v=5"></script>
+  <script defer src="interactive.js?v=4"></script>
+</body>
+</html>

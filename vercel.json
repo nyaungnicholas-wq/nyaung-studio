@@ -1,0 +1,230 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "nyaung-studio.vercel.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdnjs.cloudflare.com https://plausible.io; style-src 'self' 'unsafe-inline' https://api.fontshare.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com https://api.fontshare.com; img-src 'self' data: https:; connect-src 'self' https://plausible.io https://formspree.io; manifest-src 'self'; frame-ancestors 'self'"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/ask.js": {
+      "includeFiles": "data.js"
+    },
+    "api/status.js": {
+      "includeFiles": "data.js"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/work-ae-rig.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-ae-to-remotion.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-discipline-reels.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-dogear.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-equity-direction-study.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-execution-layer.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-finance-book.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-fintwit-dashboard.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-flow.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-futures-trader.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-grownet.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-intern-agent.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-jarvis.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-jrotc-unit-site.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-leadnet.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-mintset.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-mission-control.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-nova-studio.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-posterkit.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-quant-lab.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-quant-suite.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-reachnet.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-scoutnet.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-signaldeck.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-stock-trader.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-throughline.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-tickstream.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/work-trend-study.html",
+      "destination": "/work-markets-research.html",
+      "permanent": true
+    },
+    {
+      "source": "/v2.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index-3d.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index-classic.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
