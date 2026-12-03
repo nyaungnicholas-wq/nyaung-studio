@@ -31,7 +31,7 @@ const SCRIPTS = `
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script defer src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
-  <script src="data.js?v=7"></script>
+  <script src="data.js?v=8"></script>
   <script src="components.js?v=5"></script>
   <script src="app.js?v=6"></script>
   <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
@@ -80,7 +80,7 @@ const head = (p) => {
 const body = (p, prev, next) => {
   const st = STATUS[p.status] || 'built';
   const tags = (p.techStack || []).map((t) => `<span class="proj-tag">${esc(t)}</span>`).join('');
-  const live = (p.url) ? `<a class="btn btn-ghost" href="${liveUrl(p.url)}" target="_blank" rel="noopener" style="padding:8px 16px">Visit live ${extIcon}</a>` : '';
+  const live = (p.url) ? `<a class="btn btn-ghost" href="${liveUrl(p.url)}" target="_blank" rel="noopener" style="padding:8px 16px">${/github\.com/.test(p.url) ? 'View code' : 'Visit live'} ${extIcon}</a>` : '';
   const caseBlock = (p.problem || p.outcome) ? `
       <div class="feature-grid reveal" style="grid-template-columns:1fr 1fr;margin-bottom:8px">
         ${p.problem ? `<div class="feature"><h3>The problem</h3><p>${esc(p.problem)}</p></div>` : ''}

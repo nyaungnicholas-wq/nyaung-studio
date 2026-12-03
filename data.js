@@ -189,7 +189,7 @@ window.NS_PROJECTS = [
     "description": "A grounded AI assistant sitting on top of a purpose-built cross-border tax knowledge base covering 147 countries. It answers withholding-tax and treaty questions by retrieving from verified data rather than generating from memory, and shows the corridor data behind every answer.",
     "problem": "Cross-border withholding tax is exactly the kind of question a general chatbot answers confidently and wrongly. The real rates live in treaty tables that differ per country pair, per income type, and change over time — so an answer without a verifiable source behind it is worse than no answer.",
     "approach": "Rather than trusting a model's recall, the system ingests official treaty withholding data into a local knowledge base, marks each country corridor with how well-sourced it is, and only lets the assistant answer from what it can retrieve. Ingesting the OECD treaty withholding dataset added tens of thousands of verified rows and promoted roughly six hundred non-US corridors from single-source to verified. A global explorer lets you browse all 147 countries directly, and answers export to a PDF memo.",
-    "outcome": "Live and publicly reachable, running as a containerised app on a free hosting tier with a self-healing database bootstrap that re-seeds itself on integrity failure or version change.",
+    "outcome": "Open source on GitHub under MIT, packaged as a container with a self-healing database bootstrap that re-seeds itself on integrity failure or version change.",
     "highlights": [
       "147-country sortable tax explorer built from a real territories dataset",
       "34,819 OECD treaty withholding rows ingested and reconciled",
@@ -212,7 +212,7 @@ window.NS_PROJECTS = [
         "label": "grounding evaluation passed"
       }
     ],
-    "result": "Live and public — grounded answers across 147 countries, sources shown",
+    "result": "Open source — grounded answers across 147 countries, sources shown",
     "techStack": [
       "Python",
       "FastAPI",
@@ -220,8 +220,8 @@ window.NS_PROJECTS = [
       "React",
       "Docker"
     ],
-    "status": "Live",
-    "url": "https://n1ch0las-taxlens.hf.space",
+    "status": "Built",
+    "url": "https://github.com/nyaungnicholas-wq/intl-taxes",
     "tier": "flagship"
   },
   {

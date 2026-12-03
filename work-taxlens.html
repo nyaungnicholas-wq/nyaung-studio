@@ -22,7 +22,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="stylesheet" href="styles.css?v=8" />
   <link rel="stylesheet" href="paper.css?v=5" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"TaxLens","headline":"TaxLens — Cross-border tax answers with cited sources","description":"A grounded AI assistant sitting on top of a purpose-built cross-border tax knowledge base covering 147 countries. It answers withholding-tax and treaty questions by retrieving from verified data rather than generating from memory, and shows the corridor data behind every answer.","url":"https://n1ch0las-taxlens.hf.space","creator":{"@id":"https://nicholasnyaung.com/#nicholas"},"isPartOf":{"@id":"https://nicholasnyaung.com/#site"},"keywords":"Python, FastAPI, SQLite, React, Docker","about":"Web Apps & Tools"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"TaxLens","headline":"TaxLens — Cross-border tax answers with cited sources","description":"A grounded AI assistant sitting on top of a purpose-built cross-border tax knowledge base covering 147 countries. It answers withholding-tax and treaty questions by retrieving from verified data rather than generating from memory, and shows the corridor data behind every answer.","url":"https://github.com/nyaungnicholas-wq/intl-taxes","creator":{"@id":"https://nicholasnyaung.com/#nicholas"},"isPartOf":{"@id":"https://nicholasnyaung.com/#site"},"keywords":"Python, FastAPI, SQLite, React, Docker","about":"Web Apps & Tools"}</script>
 </head>
 <body>
   <canvas id="hero-canvas" aria-hidden="true"></canvas>
@@ -34,8 +34,8 @@
         <h1 class="reveal" data-d="1">TaxLens</h1>
         <p class="lede reveal" data-d="2">Cross-border tax answers with cited sources</p>
         <div class="case-meta reveal" data-d="3">
-          <span class="status live"><span class="sd"></span>Live</span>
-          <a class="btn btn-ghost" href="https://n1ch0las-taxlens.hf.space" target="_blank" rel="noopener" style="padding:8px 16px">Visit live <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <span class="status built"><span class="sd"></span>Built</span>
+          <a class="btn btn-ghost" href="https://github.com/nyaungnicholas-wq/intl-taxes" target="_blank" rel="noopener" style="padding:8px 16px">View code <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </div>
     </section>
@@ -48,11 +48,11 @@
         
       <div class="feature-grid reveal" style="grid-template-columns:1fr 1fr;margin-bottom:8px">
         <div class="feature"><h3>The problem</h3><p>Cross-border withholding tax is exactly the kind of question a general chatbot answers confidently and wrongly. The real rates live in treaty tables that differ per country pair, per income type, and change over time — so an answer without a verifiable source behind it is worse than no answer.</p></div>
-        <div class="feature"><h3>What I built</h3><p>Live and publicly reachable, running as a containerised app on a free hosting tier with a self-healing database bootstrap that re-seeds itself on integrity failure or version change.</p></div>
+        <div class="feature"><h3>What I built</h3><p>Open source on GitHub under MIT, packaged as a container with a self-healing database bootstrap that re-seeds itself on integrity failure or version change.</p></div>
       </div>
         <h2 class="reveal" style="font-size:clamp(24px,3vw,32px);letter-spacing:-0.02em;margin:14px 0 14px">How it works</h2>
         <div class="prose reveal" style="margin:0 0 30px"><p>Rather than trusting a model's recall, the system ingests official treaty withholding data into a local knowledge base, marks each country corridor with how well-sourced it is, and only lets the assistant answer from what it can retrieve. Ingesting the OECD treaty withholding dataset added tens of thousands of verified rows and promoted roughly six hundred non-US corridors from single-source to verified. A global explorer lets you browse all 147 countries directly, and answers export to a PDF memo.</p></div>
-        <div class="m-result reveal" style="margin:6px 0 30px"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>Live and public — grounded answers across 147 countries, sources shown</span></div>
+        <div class="m-result reveal" style="margin:6px 0 30px"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>Open source — grounded answers across 147 countries, sources shown</span></div>
         <h2 class="reveal" style="font-size:clamp(24px,3vw,32px);letter-spacing:-0.02em;margin:8px 0 16px">Highlights</h2>
         <ul class="case-list reveal"><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>147-country sortable tax explorer built from a real territories dataset</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>34,819 OECD treaty withholding rows ingested and reconciled</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>~600 country corridors promoted from single-source to verified</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Answers are grounded in retrieved data and exportable as a PDF memo</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Holding-structure optimiser and follow-and-alert on corridors you care about</span></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Self-healing container bootstrap re-seeds the database on integrity failure</span></li></ul>
         
@@ -87,7 +87,7 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script defer src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
-  <script src="data.js?v=7"></script>
+  <script src="data.js?v=8"></script>
   <script src="components.js?v=5"></script>
   <script src="app.js?v=6"></script>
   <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
