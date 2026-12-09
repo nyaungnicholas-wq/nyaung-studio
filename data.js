@@ -135,6 +135,7 @@ window.NS_PROJECTS = [
     ],
     "status": "Live",
     "url": "https://lotline-nine.vercel.app",
+    "code": "https://github.com/nyaungnicholas-wq/lotline",
     "tier": "standard"
   },
   {
@@ -257,6 +258,7 @@ window.NS_PROJECTS = [
     ],
     "status": "Live",
     "url": "https://nyaungnicholas-wq.github.io/creatorledger",
+    "code": "https://github.com/nyaungnicholas-wq/creatorledger",
     "tier": "standard",
     "selected": 6
   },
@@ -304,6 +306,7 @@ window.NS_PROJECTS = [
     ],
     "status": "Built",
     "url": "",
+    "code": "https://github.com/nyaungnicholas-wq/tickstream",
     "tier": "flagship",
     "selected": 7
   }

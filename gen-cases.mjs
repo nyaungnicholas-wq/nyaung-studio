@@ -81,6 +81,7 @@ const body = (p, prev, next) => {
   const st = STATUS[p.status] || 'built';
   const tags = (p.techStack || []).map((t) => `<span class="proj-tag">${esc(t)}</span>`).join('');
   const live = (p.url) ? `<a class="btn btn-ghost" href="${liveUrl(p.url)}" target="_blank" rel="noopener" style="padding:8px 16px">${/github\.com/.test(p.url) ? 'View code' : 'Visit live'} ${extIcon}</a>` : '';
+  const code = (p.code) ? `<a class="btn btn-ghost" href="${p.code}" target="_blank" rel="noopener" style="padding:8px 16px">View code ${extIcon}</a>` : '';
   const caseBlock = (p.problem || p.outcome) ? `
       <div class="feature-grid reveal" style="grid-template-columns:1fr 1fr;margin-bottom:8px">
         ${p.problem ? `<div class="feature"><h3>The problem</h3><p>${esc(p.problem)}</p></div>` : ''}
@@ -106,7 +107,7 @@ const body = (p, prev, next) => {
         <p class="lede reveal" data-d="2">${esc(p.tagline)}</p>
         <div class="case-meta reveal" data-d="3">
           <span class="status ${st}"><span class="sd"></span>${p.status}</span>
-          ${live}
+          ${live}${code}
         </div>
       </div>
     </section>
