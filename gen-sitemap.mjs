@@ -21,6 +21,7 @@ const url = (path, priority) => `  <url>
 const body = [
   ...PAGES.map(([p, pr]) => url(p, pr)),
   ...window.NS_PROJECTS.map((p) => url(`work-${p.slug}.html`, 0.7)),
+  ...fs.readdirSync('.').filter((f) => /^blog.*\.html$/.test(f)).sort().map((f) => url(f, 0.6)),
 ].join('\n');
 
 fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>

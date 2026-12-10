@@ -8,5 +8,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node gen-work.mjs && node gen-cases.mjs && node gen-sitemap.mjs
+      - run: node gen-work.mjs && node gen-cases.mjs && node gen-blog.mjs && node gen-sitemap.mjs
       - run: node seo-check.mjs

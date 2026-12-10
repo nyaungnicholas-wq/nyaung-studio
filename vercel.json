@@ -72,6 +72,12 @@
   },
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.nicholasnyaung.com" }],
+      "destination": "https://nicholasnyaung.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/work-dreamcollege.html",
       "destination": "/work.html",
       "permanent": true

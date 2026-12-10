@@ -23,6 +23,7 @@ const CAT = {
 Object.assign(CAT, { 'Client Websites': CAT['Tools & Websites'], 'Web Apps & Tools': CAT['Products'], 'Research': CAT['Quant & Research'] });
 Object.assign(COVER_CLASS, { 'Client Websites': 'cat-tool', 'Web Apps & Tools': 'cat-saas', 'Research': 'cat-quant' });
 
+const SHOT = { 'shanty-realestate': 'v2/img/work-shanty.jpg', 'lotline': 'v2/img/work-lotline.jpg', '1042s-organizer': 'v2/img/work-1042s.jpg', 'taxlens': 'v2/img/work-taxlens.jpg', 'creatorledger': 'v2/img/work-creatorledger.jpg', 'markets-research': 'v2/img/work-signaldeck.jpg' };
 const check = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
 const leftArrow = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>';
 const extIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>';
@@ -32,12 +33,12 @@ const SCRIPTS = `
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script defer src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
   <script src="data.js?v=9"></script>
-  <script src="components.js?v=5"></script>
+  <script src="components.js?v=6"></script>
   <script src="app.js?v=6"></script>
   <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
   <script defer src="motion.js?v=6"></script>
   <script defer src="premium.js?v=4"></script>
-  <script defer src="assistant.js?v=5"></script>
+  <script defer src="assistant.js?v=6"></script>
   <script defer src="interactive.js?v=4"></script>`;
 
 const head = (p) => {
@@ -114,7 +115,7 @@ const body = (p, prev, next) => {
 
     <section style="padding-top:8px">
       <div class="wrap case-wrap">
-        <div class="case-cover cover ${coverClass(p)} reveal"><span class="proj-emblem">${CAT[p.category] || CAT['Tools & Websites']}</span></div>
+        ${SHOT[p.slug] ? `<img class="case-shot reveal" src="${SHOT[p.slug]}" alt="${esc(p.name)} screenshot" width="1440" height="900" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:18px;border:2px solid #2a2622;display:block">` : `<div class="case-cover cover ${coverClass(p)} reveal"><span class="proj-emblem">${CAT[p.category] || CAT['Tools & Websites']}</span></div>`}
         <div class="prose reveal" style="margin:30px 0 22px"><p>${esc(p.description)}</p></div>
         ${metricsHTML}
         ${caseBlock}

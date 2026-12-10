@@ -42,7 +42,7 @@
 
     <section style="padding-top:8px">
       <div class="wrap case-wrap">
-        <div class="case-cover cover cat-quant reveal"><span class="proj-emblem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 6"/><polyline points="15 6 21 6 21 12"/></svg></span></div>
+        <img class="case-shot reveal" src="v2/img/work-signaldeck.jpg" alt="SignalDeck &amp; Markets Research screenshot" width="1440" height="900" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:18px;border:2px solid #2a2622;display:block">
         <div class="prose reveal" style="margin:30px 0 22px"><p>SignalDeck is a market-intelligence engine written in Go with an audited, falsifiable claim registry. Every forecast is pre-registered with fixed rules before results arrive, logged to a tamper-evident signed ledger, and graded later against a null baseline. The codebase spans hundreds of thousands of lines across hundreds of commits. By its own measurement the directional stock signal did not beat the baseline, and that negative finding is reported rather than hidden. Alongside SignalDeck sit nine market studies and systems: sector-rotation paper trading, a plain-English strategy backtester, a machine-learning stock-direction study, a long-only broker execution layer that runs dry-run by default, Nasdaq futures research that is backtest-only, and a falsifiable trend-following study with a negative result. TickStream, a Go consolidated crypto order book, merges Coinbase and Kraken level-2 feeds into one best bid/offer with a wait-free read path and a measured median end-to-end apply latency of 7.4 microseconds. Research only, not investment advice.</p></div>
         <div class="metric-strip reveal" style="margin:4px 0 26px"><div class="metric"><span class="mv">9</span><span class="ml">studies and systems</span></div><div class="metric"><span class="mv">7.4 µs</span><span class="ml">median order-book apply latency (TickStream)</span></div><div class="metric"><span class="mv">0</span><span class="ml">negative results hidden</span></div><div class="metric"><span class="mv">100k+</span><span class="ml">lines of code (SignalDeck)</span></div></div>
         
@@ -88,12 +88,12 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script defer src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
   <script src="data.js?v=9"></script>
-  <script src="components.js?v=5"></script>
+  <script src="components.js?v=6"></script>
   <script src="app.js?v=6"></script>
   <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
   <script defer src="motion.js?v=6"></script>
   <script defer src="premium.js?v=4"></script>
-  <script defer src="assistant.js?v=5"></script>
+  <script defer src="assistant.js?v=6"></script>
   <script defer src="interactive.js?v=4"></script>
 </body>
 </html>

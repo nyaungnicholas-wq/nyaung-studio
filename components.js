@@ -19,7 +19,7 @@
     { href: 'about.html', label: 'About', page: 'about' },
     { href: 'work.html', label: 'Work', page: 'work' },
     { href: 'services.html', label: 'Services', page: 'services' },
-    { href: 'writing.html', label: 'Writing', page: 'writing' },
+    { href: 'blog.html', label: 'Blog', page: 'blog' },
     { href: 'contact.html', label: 'Contact', page: 'contact' },
   ];
 
@@ -65,7 +65,7 @@
             <a href="work.html">Work</a>
             <a href="services.html">Services</a>
             <a href="about.html">About</a>
-            <a href="writing.html">Writing</a>
+            <a href="blog.html">Blog</a>
             <a href="now.html">Now</a>
             <a href="uses.html">Uses</a>
           </div>

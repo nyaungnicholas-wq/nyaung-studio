@@ -1,0 +1,27 @@
+<p>Most agent sites are built for buyers scrolling listings on a couch. Probate sellers are not that person. They arrive mid-process, often after a death, with a court case number and a stack of letters testamentary. They need to know if they can sell before probate closes, who pays for repairs, and whether the court will approve the price. A normal homepage with a headshot and a search bar answers none of that.</p>
+
+<h2>Niche landing pages that answer the real questions</h2>
+<p>A probate site needs pages that match the seller's mental state. One page for selling a house in probate that explains the process and the timeline. Another for "trust sales" that covers successor trustee authority and beneficiary sign-offs. A third for attorneys looking for a realtor they can refer clients to.</p>
+<p>That is the idea behind the Shanty Soerjono site. The copy is written for someone already in the middle of a probate or trust sale, not for a generic seller. You can see it live at <a href="https://shanty-realestate.com">shanty-realestate.com</a>, and the build details are in the <a href="work-shanty-realestate.html">case study</a>.</p>
+
+<h2>Lead capture that is not tied to one CRM</h2>
+<p>Realtors switch CRMs. They add marketing tools. They try a new email platform. A form that hard-codes a single webhook breaks every time. The fix is a fan-out layer: one submission writes to Resend for transactional email, pushes to HubSpot if the key exists, pushes to Brevo if that key exists, and appends a row to Google Sheets as a durable backup. Missing credentials skip that sink instead of breaking the form.</p>
+<p>This is how the Shanty site works. The form handler checks environment variables at runtime. Each destination is independent. The realtor owns the data in Sheets no matter what happens to the CRM. The same pattern works for any niche where the tech stack changes but the lead must not be lost.</p>
+
+<h2>Nurture paths split by visitor intent</h2>
+<p>A probate executor needs different follow-up than a buyer looking for a deal. An attorney needs different follow-up than both. The site should tag the lead at capture — probate, buyer, attorney — and drop them into a sequence written for that path.</p>
+<p>The Shanty site runs three automated nurture sequences, split into probate, buyer and attorney paths. A probate lead never gets an email written for a first-time buyer, and an attorney never gets a seller pitch.</p>
+
+<h2>An assistant that actually knows probate</h2>
+<p>Chat widgets that hand off to a human after hours are fine for retail. They fail for probate. An executor at 10 p.m. needs to know whether they can list before the first hearing. They need the answer now, not a "we'll call you tomorrow" form.</p>
+<p>The Shanty site has an AI probate assistant for exactly that moment. It runs on Gemini with an automatic fallback to a backup model, so an outage means a backup answer, not a dead chat. Its job is to answer the common questions and point the visitor to the right page or form. It is not a lawyer, and it should not pretend to be one.</p>
+
+<h2>A print guide as a companion piece</h2>
+<p>Some probate sellers will never fill a web form. They hold a letter from the court and want something they can set on the kitchen table. A printed guide meets them there. The constraint: not a word of the approved copy can drift. The Shanty guide is 16 pages, 8×11 portrait, paginated as a multiple of four so it saddle-stitches into a booklet with no blank leaves.</p>
+<p>The guide is generated from the same plain-text copy file that feeds the website. A build-time checker compares every line of that file against the rendered pages. A single missing or reworded line fails the build. The realtor approves the copy once. The site and the guide stay in lockstep automatically. The guide shipped in August 2026, two months after the site went live in June.</p>
+
+<h2>What this looks like in practice</h2>
+<p>The Shanty Soerjono site is a Next.js 16 build with React 19. The homepage runs Framer Motion parallax, a Three.js 3D home model, and constellation effects — motion that serves the brand without slowing the funnel. Behind the motion, the inbound system runs: niche pages, multi-sink forms, three nurture sequences, the AI assistant, and the print pipeline. All live on the realtor's domain since June 2026.</p>
+<p>The stack is not the point. The architecture is. Every piece exists because probate sellers behave differently than standard sellers. They arrive with urgency, specificity, and constraint. The site matches that reality.</p>
+
+<p>If you are building or rebuilding a probate-focused site, I can help you map the funnel, write the pages, and ship the system. <a href="contact.html">Get in touch</a> and we'll start with a short call and a plain-English plan.</p>
