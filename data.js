@@ -50,53 +50,8 @@ window.NS_PROJECTS = [
     "tier": "flagship"
   },
   {
-    "slug": "dreamcollege",
-    "selected": 2,
-    "name": "DreamCollege.ai — Site Rebuild",
-    "category": "Client Websites",
-    "tagline": "A professional marketing site rebuild with motion graphics and design tokens",
-    "description": "DreamCollege.ai is an EdTech company selling counselor-led, AI-assisted college and career planning to schools. The brief in August 2026 was to rebuild their existing marketing site so it looks professional and includes motion graphics. The client's own brand colours and type had to be preserved. An early custom palette was rejected. The rebuild was re-skinned in one pass because every colour and font comes from design tokens. The site has 27 pages including marketing pages, blog, events, resources, an interactive product demo, and mock student and counselor dashboards. SEO and accessibility work includes titles, descriptions, structured data, and keyboard navigation. Deployed on Vercel as a live preview.",
-    "problem": "The existing marketing site did not look professional and lacked motion graphics. The client needed a rebuild that preserved their brand identity while adding visual polish. An early custom colour palette was rejected by the client. The challenge was to implement a design system flexible enough to re-skin the entire site in one pass when the client finalized their tokens. The site also needed 27 distinct pages, interactive demos, and mock dashboards without a build step.",
-    "approach": "Built as a static HTML, CSS, and JavaScript site with no build step. GSAP handles motion graphics. WebGL adds visual effects. Every colour and font references design tokens so the site can be re-skinned by updating token values. The 27 pages cover marketing, blog, events, resources, an interactive product demo, and mock student and counselor dashboards. SEO and accessibility work includes page titles, meta descriptions, structured data, and full keyboard navigation. Deployed to Vercel as a live preview. Also produced a product walkthrough video for the client.",
-    "outcome": "The rebuilt site looks professional and includes motion graphics while using the client's own brand colours and type. The design-token architecture allowed a complete re-skin in one pass after the client rejected an early palette. The 27 pages include the interactive demo and both role dashboards. The live preview runs at dreamcollege.vercel.app. The client's production domain still serves their previous site. A product walkthrough video was delivered alongside the code.",
-    "highlights": [
-      "27 pages with no build step",
-      "Design-token theme swapped in one pass",
-      "GSAP motion and WebGL graphics",
-      "Interactive product demo and two role dashboards",
-      "SEO metadata, structured data and keyboard navigation",
-      "Product walkthrough video delivered"
-    ],
-    "metrics": [
-      {
-        "value": "27",
-        "label": "pages"
-      },
-      {
-        "value": "2",
-        "label": "role dashboards (student, counselor)"
-      },
-      {
-        "value": "1",
-        "label": "design-token theme"
-      }
-    ],
-    "result": "A static 27-page marketing site with motion graphics, design-token theming, and interactive demos delivered as a live Vercel preview.",
-    "techStack": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "GSAP",
-      "WebGL",
-      "Vercel"
-    ],
-    "status": "Live preview",
-    "url": "https://dreamcollege.vercel.app",
-    "tier": "flagship"
-  },
-  {
     "slug": "lotline",
-    "selected": 3,
+    "selected": 2,
     "name": "Lotline",
     "category": "Web Apps & Tools",
     "tagline": "Property valuation with ownership and repair cost estimates",
@@ -140,7 +95,7 @@ window.NS_PROJECTS = [
   },
   {
     "slug": "1042s-organizer",
-    "selected": 4,
+    "selected": 3,
     "name": "1042-S Organizer",
     "category": "Web Apps & Tools",
     "tagline": "Splits large tax PDF into individual recipient files",
@@ -183,7 +138,7 @@ window.NS_PROJECTS = [
   },
   {
     "slug": "taxlens",
-    "selected": 5,
+    "selected": 4,
     "name": "TaxLens",
     "category": "Web Apps & Tools",
     "tagline": "Cross-border tax answers with cited sources",
@@ -260,7 +215,7 @@ window.NS_PROJECTS = [
     "url": "https://nyaungnicholas-wq.github.io/creatorledger",
     "code": "https://github.com/nyaungnicholas-wq/creatorledger",
     "tier": "standard",
-    "selected": 6
+    "selected": 5
   },
   {
     "slug": "markets-research",
@@ -308,7 +263,7 @@ window.NS_PROJECTS = [
     "url": "",
     "code": "https://github.com/nyaungnicholas-wq/tickstream",
     "tier": "flagship",
-    "selected": 7
+    "selected": 6
   }
 ];
 

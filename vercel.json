@@ -72,6 +72,11 @@
   },
   "redirects": [
     {
+      "source": "/work-dreamcollege.html",
+      "destination": "/work.html",
+      "permanent": true
+    },
+    {
       "source": "/work-ae-rig.html",
       "destination": "/work.html",
       "permanent": true
